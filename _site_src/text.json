@@ -1,0 +1,314 @@
+{
+  "it": {
+    "locale": "it_IT",
+    "lang": "Italiano",
+    "title": "Burraco 3D Master | Gioca a Burraco online e offline",
+    "description": "Gioca a Burraco online in coppia o offline contro il computer. Scopri gli otto tavoli di Burraco 3D Master e scarica il gioco gratis su iPhone, iPad e Android.",
+    "skip": "Vai al contenuto",
+    "navigation": "Navigazione principale",
+    "menu": "Menu",
+    "language": "Cambia lingua",
+    "game": "Il gioco",
+    "tables": "I tavoli",
+    "faq": "Domande",
+    "download": "Scarica gratis",
+    "appStore": "Scarica su App Store",
+    "playStore": "Disponibile su Google Play",
+    "headline": [
+      "Il piacere",
+      "del Burraco"
+    ],
+    "intro": "Gioca in coppia online o sfida il computer offline. Al tuo tavolo c’è sempre posto per una partita.",
+    "features": [
+      [
+        "In coppia online",
+        "Incontra altri giocatori e gioca due contro due."
+      ],
+      [
+        "Anche senza rete",
+        "Allenati contro il computer dove vuoi, anche in viaggio."
+      ],
+      [
+        "La mossa del giorno",
+        "Risolvi tre sfide a tempo e rivedi le mosse passo dopo passo."
+      ]
+    ],
+    "gallery": "Scegli il tuo tavolo",
+    "galleryText": "Dal feltro verde al velluto blu, ogni superficie cambia la luce sulle carte. Prova gli otto tavoli qui sotto. Nel gioco puoi anche regolare l’inclinazione e la dimensione di numeri e semi.",
+    "tableNames": [
+      "Legno rustico",
+      "Noce",
+      "Feltro verde",
+      "Marmo",
+      "Velluto blu",
+      "Neon",
+      "VIP Gold",
+      "VIP Diamond"
+    ],
+    "previous": "Tavolo precedente",
+    "next": "Tavolo successivo",
+    "zoom": "Ingrandisci la schermata",
+    "close": "Chiudi",
+    "shot": "Partita di Burraco 3D Master",
+    "label": "Schermata di gioco",
+    "faqTitle": "Domande frequenti",
+    "questions": [
+      [
+        "Come si gioca a Burraco in coppia?",
+        "Al tuo turno pesca dal tallone o raccogli tutto il monte degli scarti. Puoi calare combinazioni e sequenze, oppure aggiungere carte a quelle della tua coppia. Per chiudere, la squadra deve avere preso il pozzetto e formato almeno un burraco, una calata di sette o più carte."
+      ],
+      [
+        "Posso giocare senza connessione?",
+        "Sì. Scegli la modalità offline per giocare contro il computer. Per le sfide con altri giocatori serve una connessione a Internet."
+      ],
+      [
+        "Il gioco è gratuito?",
+        "Sì, puoi scaricare e giocare a Burraco 3D Master gratis su iPhone, iPad e dispositivi Android. Il gioco include pubblicità e acquisti facoltativi."
+      ],
+      [
+        "Come posso leggere meglio le carte?",
+        "Nelle impostazioni puoi ingrandire numeri e semi. Durante la partita tieni premuta una colonna per avvicinarla e tocca Reset per tornare alla vista del tavolo."
+      ],
+      [
+        "Come chiedo assistenza?",
+        "Dal menu principale apri Altro e scegli Segnala problema. Descrivi cosa è successo e indica un indirizzo email se desideri ricevere una risposta."
+      ]
+    ],
+    "privacy": "Privacy ed eliminazione dati",
+    "again": "Torna in alto"
+  },
+  "en": {
+    "locale": "en_US",
+    "lang": "English",
+    "title": "Burraco 3D Master | Play Burraco online and offline",
+    "description": "Team up to play Burraco online or practice offline against the computer. Explore all eight tables and download Burraco 3D Master free on iPhone, iPad and Android.",
+    "skip": "Skip to content",
+    "navigation": "Main navigation",
+    "menu": "Menu",
+    "language": "Change language",
+    "game": "The game",
+    "tables": "Tables",
+    "faq": "FAQ",
+    "download": "Download free",
+    "appStore": "Download on the App Store",
+    "playStore": "Get it on Google Play",
+    "headline": [
+      "A table for",
+      "Burraco"
+    ],
+    "intro": "Team up online or play against the computer offline. There’s always a seat for you at the table.",
+    "features": [
+      [
+        "Play in pairs",
+        "Meet other players and play two against two."
+      ],
+      [
+        "Play offline",
+        "Practice against the computer anywhere, even on the go."
+      ],
+      [
+        "Move of the Day",
+        "Solve three timed puzzles and replay the moves step by step."
+      ]
+    ],
+    "gallery": "Choose your table",
+    "galleryText": "From green felt to blue velvet, each surface catches the light differently. Preview all eight tables below. In the game, you can adjust the viewing angle and make the ranks and suits larger.",
+    "tableNames": [
+      "Rustic wood",
+      "Walnut",
+      "Green felt",
+      "Marble",
+      "Blue velvet",
+      "Neon",
+      "VIP Gold",
+      "VIP Diamond"
+    ],
+    "previous": "Previous table",
+    "next": "Next table",
+    "zoom": "Enlarge screenshot",
+    "close": "Close",
+    "shot": "A game of Burraco 3D Master",
+    "label": "Gameplay screenshot",
+    "faqTitle": "Frequently asked questions",
+    "questions": [
+      [
+        "How do you play Burraco in pairs?",
+        "On your turn, draw from the stock or take the entire discard pile. You can play sets and runs or add cards to your team’s melds. To go out, your team must have picked up its reserve hand and made at least one burraco, a meld of seven or more cards."
+      ],
+      [
+        "Can I play without an internet connection?",
+        "Yes. Choose offline mode to play against the computer. You need an internet connection to play with other people."
+      ],
+      [
+        "Is the game free?",
+        "Yes. You can download and play Burraco 3D Master for free on iPhone, iPad and Android. The game includes ads and optional purchases."
+      ],
+      [
+        "How do I make the cards easier to read?",
+        "Increase the size of the ranks and suits in settings. During a game, press and hold a column for a closer look. Tap Reset to return to the table view."
+      ],
+      [
+        "How do I get help?",
+        "Open More in the main menu and choose Report problem. Describe what happened and include your email address if you’d like a reply."
+      ]
+    ],
+    "privacy": "Privacy and data deletion (Italian)",
+    "again": "Back to top"
+  },
+  "es": {
+    "locale": "es_ES",
+    "lang": "Español",
+    "title": "Burraco 3D Master | Juega al burraco con o sin conexión",
+    "description": "Juega al burraco por parejas en línea o practica sin conexión contra la máquina. Explora las ocho mesas y descarga gratis Burraco 3D Master para iPhone, iPad y Android.",
+    "skip": "Ir al contenido",
+    "navigation": "Navegación principal",
+    "menu": "Menú",
+    "language": "Cambiar idioma",
+    "game": "El juego",
+    "tables": "Mesas",
+    "faq": "Preguntas",
+    "download": "Descargar gratis",
+    "appStore": "Descargar en el App Store",
+    "playStore": "Disponible en Google Play",
+    "headline": [
+      "El placer",
+      "del burraco"
+    ],
+    "intro": "Juega por parejas en línea o enfréntate a la máquina sin conexión. Siempre hay un sitio para ti en la mesa.",
+    "features": [
+      [
+        "Por parejas",
+        "Conoce a otros jugadores en partidas de dos contra dos."
+      ],
+      [
+        "Sin conexión",
+        "Practica contra la máquina donde quieras, incluso de viaje."
+      ],
+      [
+        "La jugada del día",
+        "Resuelve tres retos contrarreloj y repasa las jugadas paso a paso."
+      ]
+    ],
+    "gallery": "Elige tu mesa",
+    "galleryText": "Del fieltro verde al terciopelo azul, cada superficie refleja la luz de forma distinta. Prueba las ocho mesas. En el juego también puedes ajustar la inclinación y el tamaño de los números y los palos.",
+    "tableNames": [
+      "Madera rústica",
+      "Nogal",
+      "Fieltro verde",
+      "Mármol",
+      "Terciopelo azul",
+      "Neón",
+      "VIP Gold",
+      "VIP Diamond"
+    ],
+    "previous": "Mesa anterior",
+    "next": "Mesa siguiente",
+    "zoom": "Ampliar captura",
+    "close": "Cerrar",
+    "shot": "Partida de Burraco 3D Master",
+    "label": "Captura del juego",
+    "faqTitle": "Preguntas frecuentes",
+    "questions": [
+      [
+        "¿Cómo se juega al burraco por parejas?",
+        "En tu turno, roba del mazo o recoge todo el montón de descartes. Puedes bajar grupos o escaleras y añadir cartas a las combinaciones de tu equipo. Para cerrar, tu pareja y tú debéis haber recogido el pozo y formado al menos un burraco, una combinación de siete cartas o más."
+      ],
+      [
+        "¿Puedo jugar sin Internet?",
+        "Sí. Elige el modo sin conexión para jugar contra la máquina. Para jugar con otras personas necesitas Internet."
+      ],
+      [
+        "¿Es gratis?",
+        "Sí. Puedes descargar y jugar a Burraco 3D Master gratis en iPhone, iPad y Android. El juego incluye anuncios y compras opcionales."
+      ],
+      [
+        "¿Cómo puedo ver mejor las cartas?",
+        "En los ajustes puedes aumentar el tamaño de los números y los palos. Durante la partida, mantén pulsada una columna para acercarla y pulsa Reset para volver a la mesa."
+      ],
+      [
+        "¿Cómo puedo pedir ayuda?",
+        "En el menú principal, abre Más y selecciona Informar problema. Describe lo ocurrido y añade tu correo electrónico si deseas recibir una respuesta."
+      ]
+    ],
+    "privacy": "Privacidad y eliminación de datos (italiano)",
+    "again": "Volver arriba"
+  },
+  "fr": {
+    "locale": "fr_FR",
+    "lang": "Français",
+    "title": "Burraco 3D Master | Jouez au burraco en ligne ou hors ligne",
+    "description": "Jouez au burraco en équipe ou entraînez-vous hors ligne contre l’ordinateur. Découvrez les huit tables et téléchargez Burraco 3D Master sur iPhone, iPad et Android.",
+    "skip": "Aller au contenu",
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "language": "Changer de langue",
+    "game": "Le jeu",
+    "tables": "Les tables",
+    "faq": "Questions",
+    "download": "Télécharger",
+    "appStore": "Télécharger dans l’App Store",
+    "playStore": "Disponible sur Google Play",
+    "headline": [
+      "Le plaisir",
+      "du burraco"
+    ],
+    "intro": "Jouez en équipe en ligne ou affrontez l’ordinateur hors ligne. Il y a toujours une place pour vous à la table.",
+    "features": [
+      [
+        "En équipe",
+        "Retrouvez d’autres joueurs pour des parties à deux contre deux."
+      ],
+      [
+        "Hors ligne",
+        "Jouez contre l’ordinateur où vous voulez, même en voyage."
+      ],
+      [
+        "Le coup du jour",
+        "Relevez trois défis chronométrés et revoyez les coups pas à pas."
+      ]
+    ],
+    "gallery": "Choisissez votre table",
+    "galleryText": "Du feutre vert au velours bleu, chaque surface reflète la lumière à sa façon. Essayez les huit tables. Dans le jeu, vous pouvez aussi régler l’inclinaison et la taille des chiffres et des symboles.",
+    "tableNames": [
+      "Bois rustique",
+      "Noyer",
+      "Feutre vert",
+      "Marbre",
+      "Velours bleu",
+      "Néon",
+      "VIP Gold",
+      "VIP Diamond"
+    ],
+    "previous": "Table précédente",
+    "next": "Table suivante",
+    "zoom": "Agrandir la capture",
+    "close": "Fermer",
+    "shot": "Partie de Burraco 3D Master",
+    "label": "Capture du jeu",
+    "faqTitle": "Questions fréquentes",
+    "questions": [
+      [
+        "Comment jouer au burraco en équipe ?",
+        "À votre tour, piochez une carte ou ramassez toute la défausse. Posez des séries et des suites ou ajoutez des cartes aux combinaisons de votre équipe. Pour terminer, votre équipe doit avoir pris sa réserve et réalisé au moins un burraco, une combinaison de sept cartes ou plus."
+      ],
+      [
+        "Puis-je jouer sans connexion ?",
+        "Oui. Choisissez le mode hors ligne pour jouer contre l’ordinateur. Une connexion est nécessaire pour jouer avec d’autres personnes."
+      ],
+      [
+        "Le jeu est-il gratuit ?",
+        "Oui. Vous pouvez télécharger Burraco 3D Master et jouer gratuitement sur iPhone, iPad et Android. Le jeu contient des publicités et propose des achats facultatifs."
+      ],
+      [
+        "Comment mieux lire les cartes ?",
+        "Dans les réglages, agrandissez les chiffres et les symboles. Pendant une partie, appuyez longuement sur une colonne pour la rapprocher. Touchez Reset pour revenir à la vue de la table."
+      ],
+      [
+        "Comment contacter l’assistance ?",
+        "Dans le menu principal, ouvrez Plus et choisissez Signaler problème. Décrivez le souci et indiquez votre adresse e-mail si vous souhaitez une réponse."
+      ]
+    ],
+    "privacy": "Confidentialité et suppression des données (italien)",
+    "again": "Haut de page"
+  }
+}
