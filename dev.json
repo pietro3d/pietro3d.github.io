@@ -2,10 +2,10 @@
   "offers": [
     {
       "id": "offer_starter_perm",
-      "title": "6.000 monete + 120 gemme",
+      "title": "6000 monete + 120 gemme",
       "description": "Starter Pack: solo al primo acquisto",
       "productId": "com.burraco3d.bundle.starter",
-      "badge": "BENVENUTO",
+      "badge": "STARTER",
       "image": "https://pietro3d.github.io/PaccoRegalo.png",
       "ctaLabel": "Acquista",
       "entryPoint": "bottom_icons_shop",
@@ -19,11 +19,29 @@
       }
     },
     {
+      "id": "offer_booster_perm",
+      "title": "15000 monete + 250 gemme",
+      "description": "Booster Pack: monete e gemme insieme",
+      "productId": "com.burraco3d.bundle.booster",
+      "badge": "BOOSTER",
+      "image": "https://pietro3d.github.io/PaccoRegalo.png",
+      "ctaLabel": "Acquista",
+      "entryPoint": "bottom_icons_shop",
+      "visibleOn": [
+        "MainMenu"
+      ],
+      "conditions": {
+        "firstPurchaseOnly": false,
+        "minPlayerLevel": 1,
+        "minCoins": 0
+      }
+    },
+    {
       "id": "offer_starter_set_2627",
-      "title": "6.000 monete + 120 gemme",
+      "title": "6000 monete + 120 gemme",
       "description": "Starter Pack: solo al primo acquisto",
       "productId": "com.burraco3d.bundle.starter",
-      "badge": "BENVENUTO",
+      "badge": "STARTER",
       "image": "https://pietro3d.github.io/PaccoRegalo.png",
       "ctaLabel": "Acquista",
       "entryPoint": "bottom_icons_shop",
@@ -40,7 +58,7 @@
     },
     {
       "id": "offer_rientro_2627",
-      "title": "12.000 monete",
+      "title": "12000 monete",
       "description": "Pacchetto salvataggio per ripartire",
       "productId": "com.burraco3d.bundle.rescue",
       "badge": "RIENTRO",
@@ -60,7 +78,7 @@
     },
     {
       "id": "offer_autunno_2627",
-      "title": "7.500 monete",
+      "title": "7500 monete",
       "description": "La ricarica giusta per l'autunno",
       "productId": "com.burraco3d.coins.medium",
       "badge": "AUTUNNO",
@@ -80,10 +98,10 @@
     },
     {
       "id": "offer_starter_ott_2627",
-      "title": "6.000 monete + 120 gemme",
+      "title": "6000 monete + 120 gemme",
       "description": "Starter Pack: solo al primo acquisto",
       "productId": "com.burraco3d.bundle.starter",
-      "badge": "BENVENUTO",
+      "badge": "STARTER",
       "image": "https://pietro3d.github.io/PaccoRegalo.png",
       "ctaLabel": "Acquista",
       "entryPoint": "bottom_icons_shop",
@@ -120,7 +138,7 @@
     },
     {
       "id": "offer_dicembre_2627",
-      "title": "32.000 monete",
+      "title": "32000 monete",
       "description": "Il pacchetto più grande dello shop",
       "productId": "com.burraco3d.coins.mega",
       "badge": "MAXI",
@@ -140,7 +158,7 @@
     },
     {
       "id": "offer_natale_2627",
-      "title": "15.000 monete + 250 gemme",
+      "title": "15000 monete + 250 gemme",
       "description": "Booster Pack per le feste",
       "productId": "com.burraco3d.bundle.booster",
       "badge": "NATALE",
@@ -160,10 +178,10 @@
     },
     {
       "id": "offer_starter_gen_2627",
-      "title": "6.000 monete + 120 gemme",
+      "title": "6000 monete + 120 gemme",
       "description": "Starter Pack: solo al primo acquisto",
       "productId": "com.burraco3d.bundle.starter",
-      "badge": "BENVENUTO",
+      "badge": "STARTER",
       "image": "https://pietro3d.github.io/PaccoRegalo.png",
       "ctaLabel": "Acquista",
       "entryPoint": "bottom_icons_shop",
@@ -180,9 +198,9 @@
     },
     {
       "id": "offer_febbraio_2627",
-      "title": "7.500 monete",
+      "title": "12000 monete",
       "description": "Ricarica di metà inverno",
-      "productId": "com.burraco3d.coins.medium",
+      "productId": "com.burraco3d.bundle.rescue",
       "badge": "RICARICA",
       "image": "https://pietro3d.github.io/PaccoRegalo.png",
       "ctaLabel": "Acquista",
@@ -200,11 +218,11 @@
     },
     {
       "id": "offer_marzo_2627",
-      "title": "260 gemme",
-      "description": "Gemme per sbloccare quello che vuoi",
-      "productId": "com.burraco3d.gems.260",
-      "badge": "GEMME",
-      "image": "https://pietro3d.github.io/PaccoRegalo.png",
+      "title": "Togli la pubblicità",
+      "description": "Niente più annunci tra una partita e l'altra",
+      "productId": "com.burraco3d.utility.removeads",
+      "badge": "RELAX",
+      "image": "https://pietro3d.github.io/RimuoviPubblicita.png",
       "ctaLabel": "Acquista",
       "entryPoint": "bottom_icons_shop",
       "visibleOn": [
@@ -219,31 +237,11 @@
       "validTo": "2027-03-14T22:00:00Z"
     },
     {
-      "id": "offer_starter_mar_2627",
-      "title": "6.000 monete + 120 gemme",
-      "description": "Starter Pack: solo al primo acquisto",
-      "productId": "com.burraco3d.bundle.starter",
-      "badge": "BENVENUTO",
-      "image": "https://pietro3d.github.io/PaccoRegalo.png",
-      "ctaLabel": "Acquista",
-      "entryPoint": "bottom_icons_shop",
-      "visibleOn": [
-        "MainMenu"
-      ],
-      "conditions": {
-        "firstPurchaseOnly": true,
-        "minPlayerLevel": 1,
-        "minCoins": 0
-      },
-      "validFrom": "2027-03-15T00:00:00Z",
-      "validTo": "2027-04-04T22:00:00Z"
-    },
-    {
       "id": "offer_pasqua_2627",
-      "title": "15.000 monete + 250 gemme",
-      "description": "Booster Pack di primavera",
+      "title": "15000 monete + 250 gemme",
+      "description": "Booster Pack di Pasqua",
       "productId": "com.burraco3d.bundle.booster",
-      "badge": "FESTE",
+      "badge": "PASQUA",
       "image": "https://pietro3d.github.io/PaccoRegalo.png",
       "ctaLabel": "Acquista",
       "entryPoint": "bottom_icons_shop",
@@ -255,12 +253,32 @@
         "minPlayerLevel": 1,
         "minCoins": 0
       },
+      "validFrom": "2027-03-15T00:00:00Z",
+      "validTo": "2027-04-04T22:00:00Z"
+    },
+    {
+      "id": "offer_starter_mar_2627",
+      "title": "6000 monete + 120 gemme",
+      "description": "Starter Pack: solo al primo acquisto",
+      "productId": "com.burraco3d.bundle.starter",
+      "badge": "STARTER",
+      "image": "https://pietro3d.github.io/PaccoRegalo.png",
+      "ctaLabel": "Acquista",
+      "entryPoint": "bottom_icons_shop",
+      "visibleOn": [
+        "MainMenu"
+      ],
+      "conditions": {
+        "firstPurchaseOnly": true,
+        "minPlayerLevel": 1,
+        "minCoins": 0
+      },
       "validFrom": "2027-04-05T00:00:00Z",
       "validTo": "2027-04-25T22:00:00Z"
     },
     {
       "id": "offer_maggio_2627",
-      "title": "12.000 monete",
+      "title": "12000 monete",
       "description": "Pacchetto salvataggio, sempre utile",
       "productId": "com.burraco3d.bundle.rescue",
       "badge": "TOP",
@@ -280,10 +298,10 @@
     },
     {
       "id": "offer_starter_giu_2627",
-      "title": "6.000 monete + 120 gemme",
+      "title": "6000 monete + 120 gemme",
       "description": "Starter Pack: solo al primo acquisto",
       "productId": "com.burraco3d.bundle.starter",
-      "badge": "BENVENUTO",
+      "badge": "STARTER",
       "image": "https://pietro3d.github.io/PaccoRegalo.png",
       "ctaLabel": "Acquista",
       "entryPoint": "bottom_icons_shop",
@@ -300,10 +318,10 @@
     },
     {
       "id": "offer_luglio_2627",
-      "title": "32.000 monete",
-      "description": "Il pacchetto più grande dello shop",
-      "productId": "com.burraco3d.coins.mega",
-      "badge": "MAXI",
+      "title": "15000 monete + 250 gemme",
+      "description": "Booster Pack dell'estate",
+      "productId": "com.burraco3d.bundle.booster",
+      "badge": "ESTATE",
       "image": "https://pietro3d.github.io/PaccoRegalo.png",
       "ctaLabel": "Acquista",
       "entryPoint": "bottom_icons_shop",
@@ -320,10 +338,10 @@
     },
     {
       "id": "offer_agosto_2627",
-      "title": "1.500 gemme",
-      "description": "La scorta di gemme più capiente",
-      "productId": "com.burraco3d.gems.1500",
-      "badge": "GEMME",
+      "title": "12000 monete",
+      "description": "La ricarica di Ferragosto",
+      "productId": "com.burraco3d.bundle.rescue",
+      "badge": "AGOSTO",
       "image": "https://pietro3d.github.io/PaccoRegalo.png",
       "ctaLabel": "Acquista",
       "entryPoint": "bottom_icons_shop",
@@ -340,7 +358,7 @@
     },
     {
       "id": "offer_finestate_2627",
-      "title": "15.000 monete + 250 gemme",
+      "title": "15000 monete + 250 gemme",
       "description": "Booster Pack di fine estate",
       "productId": "com.burraco3d.bundle.booster",
       "badge": "BOOSTER",
@@ -360,10 +378,10 @@
     },
     {
       "id": "offer_starter_set_2728",
-      "title": "6.000 monete + 120 gemme",
+      "title": "6000 monete + 120 gemme",
       "description": "Starter Pack: solo al primo acquisto",
       "productId": "com.burraco3d.bundle.starter",
-      "badge": "BENVENUTO",
+      "badge": "STARTER",
       "image": "https://pietro3d.github.io/PaccoRegalo.png",
       "ctaLabel": "Acquista",
       "entryPoint": "bottom_icons_shop",
@@ -380,7 +398,7 @@
     },
     {
       "id": "offer_autunno_2728",
-      "title": "12.000 monete",
+      "title": "12000 monete",
       "description": "La ricarica giusta per l'autunno",
       "productId": "com.burraco3d.bundle.rescue",
       "badge": "AUTUNNO",
@@ -400,10 +418,10 @@
     },
     {
       "id": "offer_starter_ott_2728",
-      "title": "6.000 monete + 120 gemme",
+      "title": "6000 monete + 120 gemme",
       "description": "Starter Pack: solo al primo acquisto",
       "productId": "com.burraco3d.bundle.starter",
-      "badge": "BENVENUTO",
+      "badge": "STARTER",
       "image": "https://pietro3d.github.io/PaccoRegalo.png",
       "ctaLabel": "Acquista",
       "entryPoint": "bottom_icons_shop",
@@ -420,11 +438,11 @@
     },
     {
       "id": "offer_novembre_2728",
-      "title": "260 gemme",
-      "description": "Gemme per sbloccare quello che vuoi",
-      "productId": "com.burraco3d.gems.260",
-      "badge": "GEMME",
-      "image": "https://pietro3d.github.io/PaccoRegalo.png",
+      "title": "Togli la pubblicità",
+      "description": "Niente più annunci tra una partita e l'altra",
+      "productId": "com.burraco3d.utility.removeads",
+      "badge": "RELAX",
+      "image": "https://pietro3d.github.io/RimuoviPubblicita.png",
       "ctaLabel": "Acquista",
       "entryPoint": "bottom_icons_shop",
       "visibleOn": [
@@ -440,7 +458,7 @@
     },
     {
       "id": "offer_dicembre_2728",
-      "title": "12.000 monete",
+      "title": "12000 monete",
       "description": "Pacchetto salvataggio per ripartire",
       "productId": "com.burraco3d.bundle.rescue",
       "badge": "RICARICA",
@@ -460,7 +478,7 @@
     },
     {
       "id": "offer_natale_2728",
-      "title": "15.000 monete + 250 gemme",
+      "title": "15000 monete + 250 gemme",
       "description": "Booster Pack per le feste",
       "productId": "com.burraco3d.bundle.booster",
       "badge": "NATALE",
